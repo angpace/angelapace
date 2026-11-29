@@ -29,15 +29,15 @@ const Services = () => {
             </li>
             <li>
               <BiCheck className='service__list-icon' />
-              <p>Coursera Certified in Cybersecurity</p>
-            </li>
-            <li>
-              <BiCheck className='service__list-icon' />
               <p>Capacity Planning</p>
             </li>
              <li>
               <BiCheck className='service__list-icon' />
               <p>Process Improvement</p>
+            </li>
+             <li>
+              <BiCheck className='service__list-icon' />
+              <p>Platform Administration</p>
             </li>
           </ul>
         </article>
@@ -59,10 +59,6 @@ const Services = () => {
             <li>
               <BiCheck className='service__list-icon' />
               <p>Zapier Workflow Automation</p>
-            </li>
-            <li>
-              <BiCheck className='service__list-icon' />
-              <p>Platform Administration</p>
             </li>
             <li>
               <BiCheck className='service__list-icon' />
